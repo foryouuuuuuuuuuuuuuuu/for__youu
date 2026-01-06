@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You 🌷</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(to bottom, #ffd6e8, #fff);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        overflow: hidden;
+    }
+
+    .card {
+        background: rgba(255,255,255,0.9);
+        padding: 40px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        max-width: 360px;
+        animation: fadeIn 2s ease;
+    }
+
+    h1 {
+        color: #e75480;
+        margin-bottom: 10px;
+    }
+
+    p {
+        color: #555;
+        font-size: 1.1em;
+        line-height: 1.5;
+        margin: 12px 0;
+    }
+
+    .tulip {
+        width: 120px;
+        margin: 20px auto;
+        animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: scale(0.9); }
+        to { opacity: 1; transform: scale(1); }
+    }
+
+    .footer {
+        margin-top: 20px;
+        font-size: 0.9em;
+        color: #999;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>For You 🌷</h1>
+    <img class="tulip" src="tulip.jpg">
+
+    <p>
+        When something doesn’t go the way we hoped, it can make us feel like we’ve let everyone down — even the people we love most.
+        That feeling is heavy… and it’s real.
+    </p>
+
+    <p>
+        But your worth was never something you had to earn through marks or results.
+        You matter because you exist — not because you performed perfectly.
+    </p>
+
+    <p>
+        And if you feel like talking about it… I’m here. I really want to listen 🤍
+    </p>
+
+    <div class="footer">Made with care, just for you</div>
+</div>
+
+</body>
+</html>
